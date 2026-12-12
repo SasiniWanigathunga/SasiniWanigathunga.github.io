@@ -3,7 +3,7 @@
 AI Research Engineer at [Robotic Assistance Devices](https://radsecurity.com/)
 B.Sc. Engineering (Hons) in Electronic and Telecommunication Engineering, University of Moratuwa
 
-**[sasiniwanigathunga.github.io/sasiniwanigathunga](https://sasiniwanigathunga.github.io/sasiniwanigathunga/)**
+**[sasiniwanigathunga.github.io](https://sasiniwanigathunga.github.io/)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sasiniwanigathunga-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sasiniwanigathunga/)
 [![Google Scholar](https://img.shields.io/badge/Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=_GKqZqwAAAAJ&hl=en)
@@ -50,14 +50,10 @@ npm run typecheck
 npm run build      # static export to ./out
 ```
 
-To build exactly as the deployed site does - served from the `/sasiniwanigathunga` subpath:
-
-```bash
-NEXT_PUBLIC_BASE_PATH=/sasiniwanigathunga npm run build
-```
-
 **Deployment.** Every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml),
 which type-checks, builds the static export, and publishes to GitHub Pages.
+The repository must be named `SasiniWanigathunga.github.io` so GitHub Pages serves it from the
+account root at `https://sasiniwanigathunga.github.io/`.
 
 **Pages.** Each topic is its own route, statically exported:
 
@@ -96,7 +92,7 @@ in `app/layout.tsx`, so there is no flash of the wrong palette.
 for the font licenses. In environments where Turbopack cannot start a local worker,
 use `npm run build -- --webpack` for the same static export.
 
-**Moving to a custom domain.** Set `NEXT_PUBLIC_BASE_PATH` in the workflow to an empty string, add a
-`public/CNAME` file containing the domain, and update `siteUrl` in [`app/layout.tsx`](app/layout.tsx).
+**Moving to a custom domain.** Add a `public/CNAME` file containing the domain and update `siteUrl`
+in [`app/layout.tsx`](app/layout.tsx).
 
 </details>

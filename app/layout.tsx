@@ -31,7 +31,7 @@ const jetbrainsMono = localFont({
   variable: "--font-mono-jb",
 });
 
-const siteUrl = "https://sasiniwanigathunga.github.io/sasiniwanigathunga";
+const siteUrl = "https://sasiniwanigathunga.github.io";
 const description =
   "Sasini Wanigathunga - AI Research Engineer at Robotic Assistance Devices. B.Sc. Engineering (Hons) in Electronic and Telecommunication Engineering, University of Moratuwa. Computer Vision and Natural Language Processing.";
 

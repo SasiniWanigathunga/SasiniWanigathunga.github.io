@@ -37,11 +37,6 @@ jobs:
         run: npm run typecheck
 
       - name: Build static export
-        # The site is served from https://<user>.github.io/sasiniwanigathunga/,
-        # so every asset needs that prefix. Change this (and next.config.ts
-        # picks it up) if the site moves to a custom domain or a user site.
-        env:
-          NEXT_PUBLIC_BASE_PATH: /sasiniwanigathunga
         run: npm run build
 
       - uses: actions/configure-pages@v6
