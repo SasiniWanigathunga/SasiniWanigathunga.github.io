@@ -7,7 +7,10 @@ export const metadata: Metadata = { title: "Projects" };
 
 export default function ProjectsPage() {
   return (
-    <PageShell title="Projects" aside={<span className="label">{projects.length}</span>}>
+    <PageShell
+      title="Projects"
+      aside={<span className="label">{String(projects.length).padStart(2, "0")} selected projects</span>}
+    >
       <ProjectList />
     </PageShell>
   );

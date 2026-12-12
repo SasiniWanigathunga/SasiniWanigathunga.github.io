@@ -36,13 +36,13 @@ export function About() {
           index="01"
           aside={<span className="label !text-[0.6rem]">Researcher / Engineer</span>}
         />
-        <div className="space-y-4">
+        <div className="about-copy space-y-5">
           {about.map((paragraph, i) => (
             <Reveal
               as="p"
               key={i}
               delay={0.04 * i}
-              className="pretty text-[0.95rem] leading-[1.9] text-ink-2"
+              className="pretty text-[1rem] leading-[1.85] text-ink-2"
             >
               <AboutContent content={paragraph.content} />
             </Reveal>

@@ -26,7 +26,7 @@ export function PageShell({ title, aside, children }: Props) {
           {index >= 0 && <span aria-hidden className="font-mono text-[0.65rem] text-accent">{String(index + 1).padStart(2, "0")} / {String(topics.length).padStart(2, "0")}</span>}
         </div>
         <div className="flex flex-wrap items-center justify-between gap-5"><h1>{title}</h1>{aside}</div>
-        {descriptions[title] && <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted">{descriptions[title]}</p>}
+        {descriptions[title] && <p className="mt-5 max-w-xl text-[0.975rem] leading-relaxed text-muted">{descriptions[title]}</p>}
       </header>
       {children}
     </div>

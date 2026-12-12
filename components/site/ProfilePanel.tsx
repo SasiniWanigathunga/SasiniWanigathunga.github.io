@@ -29,7 +29,7 @@ function PanelBody() {
         <img src={asset(profile.photo)} alt={profile.name} width={460} height={460} fetchPriority="high" />
       </Link>
       <div className="profile-identity mt-7">
-        <Link href="/" className="profile-name block text-[1.55rem] font-medium leading-[1.3] tracking-[-0.045em] transition-colors hover:text-accent">{profile.firstName}<br className="hidden lg:block" /><span className="lg:hidden"> </span>{profile.lastName}</Link>
+        <Link href="/" className="profile-name block font-serif text-[1.9rem] font-medium leading-[1.12] tracking-[-0.035em] transition-colors hover:text-accent">{profile.firstName}<br className="hidden lg:block" /><span className="lg:hidden"> </span>{profile.lastName}</Link>
         <p className="profile-subtitle mt-3 text-[0.8rem] leading-[1.8] text-ink-2">{profile.subtitle}</p>
       </div>
       <ul className="profile-links mt-6 border-t border-hairline pt-3">
