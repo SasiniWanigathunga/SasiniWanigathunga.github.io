@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1797073820.1356 "/home/sasiniwanigathunga/Sasini/Portfolio/sasiniwanigathunga/cv/main.tex" "main.pdf" "main" 1797073820.63511 0
+["pdflatex"] 1797074588.66043 "/home/sasiniwanigathunga/Sasini/Portfolio/sasiniwanigathunga/cv/main.tex" "main.pdf" "main" 1797074589.16144 0
   "/etc/texmf/web2c/texmf.cnf" 1790835456.03193 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/sasiniwanigathunga/Sasini/Portfolio/sasiniwanigathunga/cv/main.tex" 1797073671.31569 31055 5163be168e35c45ece60211ce800ab92 ""
+  "/home/sasiniwanigathunga/Sasini/Portfolio/sasiniwanigathunga/cv/main.tex" 1797074588.47705 31241 058a5654c6fc74891689b036c1593948 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1622837620 2920 d63721872b8c77041b88e51b8f7c291d ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1622837620 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free2.enc" 1622837620 2906 e48aa7c95dea478a2e011bcb4f7878c9 ""
@@ -123,9 +123,9 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1790835532.88684 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1790835559 8212666 cd2d285dee6501127e554434e3d28aa8 ""
-  "main.aux" 1797073820.58629 1235 31d54bd85dd24fd164e796c57289382f "pdflatex"
-  "main.out" 1797073820.58729 960 c66b8589eb9b3164acd3a3e6a2f6a656 "pdflatex"
-  "main.tex" 1797073671.31569 31055 5163be168e35c45ece60211ce800ab92 ""
+  "main.aux" 1797074589.11209 1235 31d54bd85dd24fd164e796c57289382f "pdflatex"
+  "main.out" 1797074589.11209 960 c66b8589eb9b3164acd3a3e6a2f6a656 "pdflatex"
+  "main.tex" 1797074588.47705 31241 058a5654c6fc74891689b036c1593948 ""
   (generated)
   "main.aux"
   "main.log"
