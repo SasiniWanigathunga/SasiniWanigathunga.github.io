@@ -69,9 +69,7 @@
 
 % -------------------- CUSTOM COMMANDS --------------------
 \newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
+  \item\small{#1 \vspace{-1pt}}
 }
 
 \newcommand{\resumeSubheading}[4]{
@@ -79,34 +77,35 @@
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-3pt}
 }
 
 \newcommand{\resumeSubSubheading}[2]{
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       \textit{\small#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-4pt}
 }
 
 \newcommand{\resumeProjectHeading}[2]{
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       \small#1 & #2 \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-4pt}
 }
 
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, topsep=2pt, itemsep=2pt, parsep=0pt, partopsep=0pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.25in, topsep=2pt, itemsep=0pt, parsep=0pt, partopsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \setlength{\footskip}{4.08003pt}
+\setlength{\multicolsep}{2pt}
 
-\linespread{1.2} 
+\linespread{1.15}
 
 % -------------------- START OF DOCUMENT --------------------
 \begin{document}
@@ -137,7 +136,6 @@
 % -------------------- EDUCATION --------------------
 \section{Education}
   \resumeSubHeadingListStart
-    \vspace{5pt}
     \resumeSubheading
       {University of Moratuwa, Sri Lanka}{2021 - 2025}
       {B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering}{\textbf{GPA: 3.90/4.0}}
@@ -145,7 +143,6 @@
       
       \resumeItemListStart
         \resumeItem{\textbf{Dean's List:} Semesters 1, 2, 3, 4, 6, 7 and 8}
-        \vspace{2pt}
         \resumeItem{\textbf{Selected Coursework:} Deep Learning for Vision, Image Processing and Machine Vision, Pattern Recognition, Introduction to Engineering Optimization, Data Structures and Algorithms, Applied Statistics, Linear Algebra, Calculus, Neural Networks and Fuzzy Logic, Security in Cyber-Physical Systems}
       \resumeItemListEnd 
     % \vspace{5pt}
@@ -233,19 +230,11 @@
             \resumeItem{Developed a retrieval-augmented generation (RAG) system for operational log analysis and natural-language security incident investigation.}
             \resumeItem{Conducted research and development on video-based fall detection and keyframe extraction.}
         \resumeItemListEnd
-\resumeSubHeadingListEnd
-
-\vspace{-15pt}
-\resumeSubHeadingListStart
     \resumeProjectHeading
         {\textbf{Machine Learning Engineer - Intern} $|$ FcodeLabs, Sri Lanka}{Nov 2023 - May 2024}
     \resumeItemListStart
         \resumeItem{Worked on privacy-focused ML solutions, including developing a novel method for removing PII from speech data and building production-ready NLP modules for privacy data masking and LLM-based activity suggestion features.}
     \resumeItemListEnd  
-\resumeSubHeadingListEnd
-\vspace{-30pt}
-
-\resumeSubHeadingListStart
     \resumeProjectHeading
         {\textbf{Visiting Instructor} $|$ University of Moratuwa, Sri Lanka}{Feb - Apr 2024}
     \resumeItemListStart
@@ -283,14 +272,12 @@
 \section{Publications}
 \resumeSubHeadingListStart
 
-\vspace{-1pt}
 \resumeProjectHeading
     {\small\textbf{\href{https://www.sciencedirect.com/science/article/pii/S0893608026011445}{Test-Time Optimization for Domain Adaptive Open Vocabulary Segmentation}}}{Neural Networks, 2027} \\
     \vspace{8pt}
     U De Silva$^{*}$, D Samaraweera$^{*}$, \underline{S Wanigathunga}$^{*}$, K Kariyawasam$^{*}$, K Ranasinghe, M Naseer, R Rodrigo \\
 {\footnotesize $^{*}$ Equal contribution}
 
-\vspace{-1pt}
 \item
 \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
     \small\textbf{\href{https://openreview.net/forum?id=rlu2dDSP7i}{Spoken Named Entity Localization as a Dense Prediction Task:}} & OpenReview, 2025 \\
@@ -304,8 +291,9 @@
 \resumeSubHeadingListEnd
 
 % -------------------- SKILLS --------------------
+\newpage
 \section{Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
+ \begin{itemize}[leftmargin=0.15in, label={}, topsep=2pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
     {\small
     \small{\item{
     % \vspace{5pt}
@@ -355,24 +343,17 @@
 %     \resumeSubHeadingListEnd
 
 \section{Awards}
-\begin{itemize}[leftmargin=0pt, label={}]
-    \item \textbf{\small{Prof. C. Patuwathavithane Memorial Award} $|$ \small{\textbf{Academic Year 2023/2024}}} \hfill \textit{Sep 2026} \\
+\begin{itemize}[leftmargin=0pt, label={}, topsep=2pt, itemsep=0pt, parsep=0pt, partopsep=0pt]
+    \item \textbf{\small{Prof. C. Patuwathavithane Memorial Award} $|$ \small{\textbf{Academic Year 2023/2024}}} \hfill \textit{Sep 2026}
     % \small{Awarded for achieving the highest GPA in Semesters 7 and 8 in Faculty of Engineering.}
-    \vspace{-2pt}
-    \item \textbf{\small{Prof. K.K.Y.W. Perera Award} $|$ \small{\textbf{Academic Year 2023/2024}}} \hfill \textit{Sep 2026} \\
+    \item \textbf{\small{Prof. K.K.Y.W. Perera Award} $|$ \small{\textbf{Academic Year 2023/2024}}} \hfill \textit{Sep 2026}
     % \small{Awarded for achieving the highest GPA in Semesters 7 and 8 in Electronic and Telecommunication Engineering.}
-    \vspace{-2pt}
-    \item \textbf{\small{World Rank 6 in IEEE SPS Video and Image Processing (VIP) Cup 2023}} \hfill \textit{Aug - Sep 2023} \\
+    \item \textbf{\small{World Rank 6 in IEEE SPS Video and Image Processing (VIP) Cup 2023}} \hfill \textit{Aug - Sep 2023}
     % \small{Team: TESSERACT $|$ Achieved F1 score of 0.7921 for ophthalmic biomarkers detection.}
-    \vspace{-2pt}
-    \item \textbf{\small{IEEEXtreme 17.0} $|$ \small{\textbf{World Rank: 389} $|$ \textbf{Country Rank: 26}}} \hfill \textit{Oct 2023} \\
-    \vspace{-2pt}
-    \item \textbf{\small{IEEEXtreme 16.0} $|$ \small{\textbf{World Rank: 874} $|$ \textbf{Country Rank: 61}}} \hfill \textit{Oct 2022} \\
-    \vspace{-2pt}
+    \item \textbf{\small{IEEEXtreme 17.0} $|$ \small{\textbf{World Rank: 389} $|$ \textbf{Country Rank: 26}}} \hfill \textit{Oct 2023}
+    \item \textbf{\small{IEEEXtreme 16.0} $|$ \small{\textbf{World Rank: 874} $|$ \textbf{Country Rank: 61}}} \hfill \textit{Oct 2022}
     % \item \textbf{\small{Mahapola Higher Education (Merit) Scholarship}} \hfill \textit{Aug 2021} \\
     % \small{Awarded for outstanding performance in GCE A/L Examination $|$ Ranked 97th in the country.}
-    \vspace{-2pt}
-
     % \item \textbf{Colours Award - Sujatha Vidyalaya} \hfill \textit{2017} \\
     % \small{Awarded for performance in chess at the national level.}
 \end{itemize}
@@ -388,11 +369,9 @@
             % \vspace{5pt}
             % \textbf{\small Domain Adaptive Open Vocabulary Semantic Segmentation} $|$ \footnotesize\emph{Computer Vision, VLMs, Prompt Learning}
             % \resumeItem{Skills: Computer Vision, Deep Learning, Vision Language Models, Prompt Learning}
-            \vspace{-5pt}
             \resumeItem{Developed a novel test-time optimization framework. Evaluated across 22 challenging domain specific datasets and obtained overall +2.03 mIoU improvement over the state-of-the-art.}
             % \resumeItem{Evaluated across 22 challenging domain specific datasets and obtained overall +2.03 mIoU improvement over the state-of-the-art.}
         \resumeItemListEnd
-        \vspace{-5pt}
         \resumeProjectHeading
         {\textbf{Spoken Named Entity Localization} $|$ \footnotesize\emph {NLP, NER, Spoken Language Understanding}}{Mar 2024 - Present}
         % \resumeItemListStart
@@ -400,21 +379,16 @@
         %     \resumeItem{Developed a novel approach for text-independent PII removal in speech data. Achieved +4.1 frame-level F1 score, while using 67\% fewer parameters and low latency over the state-of-the-art.}
         % \resumeItemListEnd
         \resumeItemListStart
-            \vspace{-5pt}
             \resumeItem{Developed a novel approach for text-independent PII removal in speech data. Achieved +6.4 frame-level F1 and 21\% less over-muting than the best spoken-NER pipeline, at equal PII leakage.}
         \resumeItemListEnd
-        \vspace{-5pt}
         \resumeProjectHeading
         {\textbf{ProjectPulseAI }{\href{https://github.com/SasiniWanigathunga/ProjectPulseAI.git}{\faIcon{external-link-square-alt}}} $|$ \footnotesize\emph{LLMs, Groq, RAG, Next.js, Jira API, AstraDB}}{Jan 2025}
         \resumeItemListStart
-            \vspace{-5pt}
             \resumeItem{Developed a LLM-powered application for project managers using Retrieval-Augmented Generation (RAG) to integrate project documents, company resources, web links, and Jira issue tracking.}
         \resumeItemListEnd
-        \vspace{-5pt}
         \resumeProjectHeading
         {\textbf{Ophthalmic Biomarker Detection {\href{https://github.com/SasiniWanigathunga/VIP-Cup-2023.git}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{Computer Vision, Deep Learning}}{Aug - Oct 2023}
         \resumeItemListStart
-            \vspace{-5pt}
             \resumeItem{Optimized the algorithm to predict the presence or absence of biomarkers on OCT scan images. Tested with different preprocessing techniques and backbones and optimized the model by changing the classification layers.}
             % \resumeItem{World Rank 6 in IEEE SPS Video and Image Processing (VIP) Cup 2023}
             %\resumeItem{Solved problems relating to asynchronous tasks}
@@ -453,17 +427,14 @@
             
         %     % \resumeItem{Published to GitHub and spigotmc.org}
         % \resumeItemListEnd
-        \vspace{-5pt}
         \resumeProjectHeading
         {\textbf{Software Design Competition }{\href{https://github.com/SasiniWanigathunga/SDC_Tesseract.git}
         {\faIcon{external-link-square-alt}}} $|$ \footnotesize\emph{Unity, C\# Programming}}{Jan - July 2024} 
         \resumeItemListStart
             % \vspace{2pt}
             % \resumeItem{Skills: Unity, C\# Programming}
-            \vspace{-5pt}
             \resumeItem{Designed a game using Unity with WebGL including API authentication, player profile, a questionnaire that can be opened using a web browser, dynamic and interactive game environment and a leaderboard.}
         \resumeItemListEnd
-        \vspace{-5pt}
         % \resumeProjectHeading
         % {\textbf{Non-pipelined Single Stage (Cycle) RISC-V Processor Design }{\href{https://github.com/SasiniWanigathunga/Single_Cycle_RISCV_Processor.git}{\faIcon{external-link-square-alt}}} $|$ \footnotesize\emph{SystemVerilog, Xilinx}}{Sep - Oct 2023}
         % \resumeItemListStart
@@ -532,7 +503,6 @@
     \resumeProjectHeading
         {\textbf{{IEEE Industrial Electronics Society Student Branch Chapter - University of Moratuwa}}}{}
         \resumeItemListStart
-        \vspace{-2pt}
         \resumeItem{{Secretary}, {Chief Editor}, {Assistant Editor}, {Member of Public Relations Team}}
             % \resumeItem{{Secretary} (Mar 2025 -  Present)}
             % \resumeItem{{Chief Editor} (Sep 2023 -  Sep 2024)}
@@ -545,11 +515,9 @@
             % \vspace{2pt}
             % \resumeItem{Member of Public Relations Team (Sep 2021 - Present)}
         \resumeItemListEnd
-    \vspace{-10pt}
     \resumeProjectHeading
         {\textbf{{Electronic Club - University of Moratuwa}}}{}
         \resumeItemListStart
-        \vspace{-2pt}
         \resumeItem{{Project Chairperson}, {Student Editor-in-Chief}, {Editor}, {Sub Editor}}
             % \resumeItem{{Chairperson for two webinars: webinar on `Path towards a successful publication' (Sep 2023) \&  webinar on `Visual SLAM' (Sep 2023)}}
             % \resumeItem{{Student Editor-in-Chief for the E-Carrier magazine}}
@@ -565,18 +533,15 @@
 
 %{\href{https://ent.uom.lk/wp-content/uploads/2022/11/E-Carrier-2022-Oct-Issue.pdf}{\faIcon{external-link-square-alt}}}
         \resumeItemListEnd
-    \vspace{-10pt}
     \resumeProjectHeading
         {\textbf{{AIESEC in Colombo South, Sri Lanka}}}{}
         \resumeItemListStart
-        \vspace{-2pt}
             \resumeItem{{Content Specialist in Public Relations and Marketing Team, iGT International Relations and Matching Team}}
             % \vspace{2pt}
             % \resumeItem{Content Specialist in Public Relations and Marketing Team $|$ Winter 22.23 (Aug 2022 - Apr 2023)}
             % \vspace{2pt}
             % \resumeItem{iGT International Relations and Matching Team Member (Jan 2022 - Aug 2022)}
         \resumeItemListEnd
-    \vspace{-5pt}
     \resumeSubHeadingListEnd
 
 
@@ -585,7 +550,6 @@
 % \vspace{1pt}
 \section{References}
 
-\vspace{-15pt} 
 \begin{multicols}{2} % Start two-column layout
 {\footnotesize
   \textbf{Prof. Ranga Rodrigo} \\
