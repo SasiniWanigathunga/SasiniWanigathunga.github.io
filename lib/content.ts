@@ -34,7 +34,7 @@ export const links = {
   arxiv: "https://arxiv.org/abs/2501.04696",
   /** Elsevier author share link for the Neural Networks article. */
   neuralNetworks: "https://authors.elsevier.com/c/1nvvg3BBjKzNSr",
-  cv: "/Sasini_Wanigathunga_2026.pdf",
+  cv: "/Sasini_Wanigathunga.pdf",
   rad: "https://radsecurity.com/",
   uom: "https://uom.lk/",
   medium: "https://medium.com/@wanigathungasasini",

@@ -80,7 +80,7 @@ index card and no count.
 
 **Editing content.** All content - roles, publications, projects, skills, awards, education - lives in
 [`lib/content.ts`](lib/content.ts), sourced verbatim from the CV, arXiv and Google Scholar. Change it
-there and every page follows. The CV PDF served by the site is `public/Sasini_Wanigathunga_2026.pdf`,
+there and every page follows. The CV PDF served by the site is `public/Sasini_Wanigathunga.pdf`,
 and the profile photo is `public/profile.jpg`.
 
 **Theming.** Both palettes are CSS custom properties at the top of [`app/globals.css`](app/globals.css) -
