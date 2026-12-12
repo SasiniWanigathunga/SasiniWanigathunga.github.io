@@ -35,7 +35,7 @@ export function EducationList() {
                 <ul className="mt-2.5 space-y-1">
                   {entry.notes.map((note) => (
                     <li key={note} className="flex items-baseline gap-2 text-[0.875rem] text-ink-2">
-                      <span aria-hidden className="h-px w-2.5 shrink-0 bg-hairline-strong" />
+                      <span aria-hidden className="size-1 shrink-0 rounded-full bg-hairline-strong" />
                       {note}
                     </li>
                   ))}

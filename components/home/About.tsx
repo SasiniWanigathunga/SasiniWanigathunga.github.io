@@ -2,22 +2,28 @@ import { about, links } from "@/lib/content";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
-function withLink(text: string, key: keyof typeof links, label: string) {
-  const [before, after] = text.split(`{${key}}`);
-  return (
-    <>
-      {before}
+function AboutContent({ content }: { content: (typeof about)[number]["content"] }) {
+  return content.map((part, index) => {
+    const text = part.strong ? (
+      <strong className="font-semibold text-ink">{part.text}</strong>
+    ) : (
+      part.text
+    );
+
+    return part.href ? (
       <a
-        href={links[key]}
+        key={`${part.text}-${index}`}
+        href={links[part.href]}
         target="_blank"
         rel="noopener noreferrer"
         className="link-underline text-ink underline transition-colors hover:text-accent"
       >
-        {label}
+        {text}
       </a>
-      {after}
-    </>
-  );
+    ) : (
+      <span key={`${part.text}-${index}`}>{text}</span>
+    );
+  });
 }
 
 export function About() {
@@ -34,11 +40,11 @@ export function About() {
           {about.map((paragraph, i) => (
             <Reveal
               as="p"
-              key={paragraph.linkKey}
+              key={i}
               delay={0.04 * i}
               className="pretty text-[0.95rem] leading-[1.9] text-ink-2"
             >
-              {withLink(paragraph.text, paragraph.linkKey, paragraph.linkText)}
+              <AboutContent content={paragraph.content} />
             </Reveal>
           ))}
         </div>

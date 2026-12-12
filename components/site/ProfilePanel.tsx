@@ -31,7 +31,6 @@ function PanelBody() {
       <div className="profile-identity mt-7">
         <Link href="/" className="profile-name block text-[1.55rem] font-medium leading-[1.3] tracking-[-0.045em] transition-colors hover:text-accent">{profile.firstName}<br className="hidden lg:block" /><span className="lg:hidden"> </span>{profile.lastName}</Link>
         <p className="profile-subtitle mt-3 text-[0.8rem] leading-[1.8] text-ink-2">{profile.subtitle}</p>
-        <p className="profile-location label mt-4 flex items-center gap-2 !text-[0.6rem]"><span aria-hidden className="size-1.5 rounded-full bg-accent" />Based in {profile.location}</p>
       </div>
       <ul className="profile-links mt-6 border-t border-hairline pt-3">
         {externalLinks.map(({ label, href, Icon, color }) => (

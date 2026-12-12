@@ -3,8 +3,9 @@
  *
  * Every string here comes from the CV (Sasini_Wanigathunga_2026), the arXiv
  * record for arXiv:2501.04696, the Neural Networks article (Elsevier PII
- * S0893608026011445), the Google Scholar profile, the LinkedIn profile, or the
- * GitHub profile. Descriptions use the CV's own wording.
+ * S0893608026011445), the DEnSNEL OpenReview submission, the Google Scholar
+ * profile, the LinkedIn profile, or the GitHub profile. Descriptions use the
+ * CV's own wording.
  *
  * Deliberately omitted for privacy: personal phone number, and the referees'
  * names, phone numbers and email addresses. Those remain in the PDF.
@@ -19,7 +20,6 @@ export const profile = {
   lastName: "Wanigathunga",
   /** Verbatim from the GitHub profile bio. */
   subtitle: "AI Research Engineer · ENTC Graduate, University of Moratuwa",
-  location: "Sri Lanka",
   email: "wanigathungasasini@gmail.com",
   photo: "/profile.jpg",
   /** Research interests as listed on the Google Scholar profile. */
@@ -36,6 +36,7 @@ export const links = {
   neuralNetworks: "https://authors.elsevier.com/c/1nvvg3BBjKzNSr",
   cv: "/Sasini_Wanigathunga.pdf",
   rad: "https://radsecurity.com/",
+  fcodelabs: "https://www.fcodelabs.com/",
   uom: "https://uom.lk/",
   medium: "https://medium.com/@wanigathungasasini",
 } as const;
@@ -44,29 +45,56 @@ export const links = {
  * About. Plain statements of fact drawn from the CV - current role and its
  * scope, degree and result, research area, prior positions.
  */
-export const about = [
+type AboutPart = {
+  text: string;
+  href?: keyof typeof links;
+  strong?: boolean;
+};
+
+export const about: { content: AboutPart[] }[] = [
   {
-    text: "I am an AI Research Engineer at {rad}, working on agentic AI, AI automation, and video analytics solutions for surveillance applications, with a focus on deep learning research.",
-    linkKey: "rad" as const,
-    linkText: "Robotic Assistance Devices",
+    content: [
+      { text: "I am an AI Research Engineer at " },
+      { text: "Robotic Assistance Devices", href: "rad" },
+      {
+        text: ", working on agentic AI, AI automation, and video analytics solutions for surveillance applications, with a focus on deep learning research.",
+      },
+    ],
   },
   {
-    text: "I completed my B.Sc. Engineering (Hons) in Electronic and Telecommunication Engineering at the {uom} in 2025, with a GPA of 3.90/4.0 and a place on the Dean's List in seven of eight semesters. My research areas are computer vision and natural language processing.",
-    linkKey: "uom" as const,
-    linkText: "University of Moratuwa",
+    content: [
+      { text: "I completed my " },
+      {
+        text: "B.Sc. Engineering (Hons) in Electronic and Telecommunication Engineering",
+        strong: true,
+      },
+      { text: " at the " },
+      { text: "University of Moratuwa", href: "uom" },
+      { text: " in 2025, with a " },
+      { text: "GPA of 3.90/4.0", strong: true },
+      {
+        text: " and a place on the Dean's List in seven of eight semesters. My research areas are computer vision and natural language processing.",
+      },
+    ],
   },
   {
-    text: "My undergraduate research on domain adaptive open vocabulary segmentation is published in {neuralNetworks} (Elsevier, 2027). Before joining Robotic Assistance Devices I was a machine learning engineer intern at FcodeLabs, where I worked on privacy-focused ML, and a visiting instructor at the University of Moratuwa.",
-    linkKey: "neuralNetworks" as const,
-    linkText: "Neural Networks",
+    content: [
+      { text: "My undergraduate research on domain adaptive open vocabulary segmentation is published in " },
+      { text: "Neural Networks", href: "neuralNetworks" },
+      { text: ", 2027 (Q1 Journal). Before joining Robotic Assistance Devices I was a machine learning engineer intern at " },
+      { text: "FcodeLabs", href: "fcodelabs" },
+      {
+        text: ", where I worked on privacy-focused ML, and a visiting instructor at the University of Moratuwa.",
+      },
+    ],
   },
-] as const;
+];
 
 /** Dated entries, newest first. Each one is a fact stated on the CV. */
 export const updates = [
   {
     date: "2026",
-    text: "Test-Time Optimization for Domain Adaptive Open Vocabulary Segmentation published in Neural Networks (Elsevier).",
+    text: "Test-Time Optimization for Domain Adaptive Open Vocabulary Segmentation published in Neural Networks (Q1 Journal).",
     href: links.neuralNetworks,
   },
   {
@@ -115,13 +143,30 @@ export const publications: Publication[] = [
       { name: "Muzammal Naseer" },
       { name: "Ranga Rodrigo" },
     ],
-    venue: "Neural Networks (Elsevier), 2027 · arXiv:2501.04696",
+    venue: "Neural Networks (Q1 Journal), 2027 · arXiv:2501.04696",
     abstract:
       "We present Seg-TTO, a novel framework for zero-shot, open-vocabulary semantic segmentation (OVSS), designed to excel in specialized domain tasks. While current open-vocabulary approaches show impressive performance on standard segmentation benchmarks under zero-shot settings, they fall short of supervised counterparts on highly domain-specific datasets. We focus on segmentation-specific test-time optimization to address this gap. Segmentation requires an understanding of multiple concepts within a single image while retaining the locality and spatial structure of representations. We propose a novel self-supervised objective adhering to these requirements and use it to align the model parameters with input images at test time. In the textual modality, we learn multiple embeddings for each category to capture diverse concepts within an image, while in the visual modality, we calculate pixel-level losses followed by embedding aggregation operations specific to preserving spatial structure. Our resulting framework termed Seg-TTO is a plug-and-play module. We integrate Seg-TTO with three state-of-the-art OVSS approaches and evaluate across 22 challenging OVSS tasks covering a range of specialized domains. Our Seg-TTO demonstrates clear performance improvements (up to 27% mIoU increase on some datasets) establishing new state-of-the-art. Our code and models will be released publicly.",
     links: [
       { label: "Neural Networks", href: links.neuralNetworks },
       { label: "arXiv", href: "https://arxiv.org/abs/2501.04696" },
       { label: "PDF", href: "https://arxiv.org/pdf/2501.04696" },
+    ],
+  },
+  {
+    date: "2025",
+    title: "Spoken Named Entity Localization as a Dense Prediction Task: End-to-End Frame-Wise Entity Detection",
+    authors: [
+      { name: "Didula Samaraweera", equalContribution: true },
+      { name: "Sasini Wanigathunga", isMe: true, equalContribution: true },
+      { name: "Oshan Jayawardena" },
+      { name: "Sampath Perera" },
+    ],
+    venue: "OpenReview, 2025",
+    abstract:
+      "DEnSNEL is an end-to-end model for locating named entities directly at the frame level in speech, without generating intermediate text or character representations. It treats localization as dense binary prediction and combines a lightweight encoder-classifier with a learnable complex filter bank and a boundary-focused loss. On the SLUE Phase 2 benchmark, the approach improves frame-level localization while using substantially fewer parameters, making it practical for low-latency, privacy-sensitive speech processing.",
+    links: [
+      { label: "OpenReview", href: "https://openreview.net/forum?id=rlu2dDSP7i" },
+      { label: "PDF", href: "https://openreview.net/pdf?id=rlu2dDSP7i" },
     ],
   },
 ];
@@ -150,6 +195,7 @@ export const experience: Role[] = [
     ],
     description: [
       "Developed browser-based automation for security operations, including dashboard navigation and interaction workflows.",
+      "Contributed to developing a fully on-device AI system for security event analysis.",
       "Developed automated camera-health monitoring and focus correction using image blur scores.",
       "Developed agentic workflows for a voice assistant and a multi-agent vision-language model (VLM) harness.",
       "Deployed and evaluated machine learning models on AWS using SageMaker, EC2, and S3, assessing inference performance and scalability.",
@@ -160,6 +206,7 @@ export const experience: Role[] = [
   {
     org: "FcodeLabs",
     orgNote: "Sri Lanka",
+    url: links.fcodelabs,
     positions: [{ title: "Machine Learning Engineer - Intern", period: "Nov 2023 - May 2024" }],
     description: [
       "Worked on privacy-focused ML solutions, including developing a novel method for removing PII from speech data and building production-ready NLP modules for privacy data masking and LLM-based activity suggestion features.",
@@ -207,7 +254,7 @@ export const projects: Project[] = [
     title: "Spoken Named Entity Localization",
     period: "Mar 2024 - Present",
     description:
-      "Developed a novel approach for text-independent PII removal in speech data. Achieved +4.1 frame-level F1 score, while using 67% fewer parameters and low latency over the state-of-the-art.",
+      "Developed a novel approach for text-independent PII removal in speech data. Achieved +6.4 frame-level F1 and 21% less over-muting than the best spoken-NER pipeline, at equal PII leakage.",
     stack: ["NLP", "NER", "Spoken Language Understanding"],
   },
   {
@@ -477,8 +524,17 @@ export const skills = [
     items: ["vLLM", "ONNX Runtime", "TensorRT"],
   },
   {
-    group: "Cloud Infrastructure & Deployment",
-    items: ["AWS SageMaker", "AWS EC2", "AWS S3", "AWS CloudWatch", "Docker", "REST APIs"],
+    group: "Cloud & Deployment",
+    items: [
+      "AWS SageMaker",
+      "AWS EC2",
+      "AWS S3",
+      "AWS CloudWatch",
+      "Redis",
+      "Docker",
+      "REST APIs",
+      "NVIDIA DeepStream",
+    ],
   },
 ] as const;
 
