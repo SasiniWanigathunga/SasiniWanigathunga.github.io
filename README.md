@@ -48,6 +48,7 @@ npm install
 npm run dev        # http://localhost:3000
 npm run typecheck
 npm run build      # static export to ./out
+npm run build:cv   # compile cv/main.tex into public/Sasini_Wanigathunga.pdf
 ```
 
 **Deployment.** Every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml),
@@ -81,7 +82,8 @@ index card and no count.
 **Editing content.** All content - roles, publications, projects, skills, awards, education - lives in
 [`lib/content.ts`](lib/content.ts), sourced verbatim from the CV, arXiv and Google Scholar. Change it
 there and every page follows. The CV PDF served by the site is `public/Sasini_Wanigathunga.pdf`,
-and the profile photo is `public/profile.jpg`.
+and its LaTeX source is `cv/main.tex`. Run `npm run build:cv` after editing the source. The profile
+photo is `public/profile.jpg`.
 
 **Theming.** Both palettes are CSS custom properties at the top of [`app/globals.css`](app/globals.css) -
 white and academic blue for light, charcoal and soft blue for dark. The theme is resolved before first paint by an inline script

@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:cv": "mkdir -p /tmp/sasini-portfolio-cv && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=/tmp/sasini-portfolio-cv cv/main.tex && cp /tmp/sasini-portfolio-cv/main.pdf public/Sasini_Wanigathunga.pdf",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "serve:out": "npx --yes serve out -l 4173"
