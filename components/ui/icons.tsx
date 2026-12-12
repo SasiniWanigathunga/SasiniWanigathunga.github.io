@@ -65,6 +65,24 @@ export function Scholar({ className = "size-4", ...p }: IconProps) {
   );
 }
 
+export function Orcid({ className = "size-4", ...p }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden className={className} {...p}>
+      <circle cx="12" cy="12" r="9.25" />
+      <path d="M8.3 10.1v6M8.3 7.6v.1M11.3 10.1h1.8a3 3 0 0 1 0 6h-1.8v-6Z" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+export function MapPin({ className = "size-4", ...p }: IconProps) {
+  return (
+    <svg {...base} className={className} {...p}>
+      <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </svg>
+  );
+}
+
 export function Download({ className = "size-4", ...p }: IconProps) {
   return (
     <svg {...base} className={className} {...p}>

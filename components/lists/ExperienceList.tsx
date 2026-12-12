@@ -8,13 +8,13 @@ export function ExperienceList() {
       {experience.map((role, i) => (
         <Reveal as="li" key={role.org} delay={0.04 * i}>
           <article className="entry">
-            <span className="label !text-[0.625rem] sm:pt-1.5">
+            <span className="label !text-[0.72rem] sm:pt-1.5">
               {role.positions[role.positions.length - 1].period.split(" - ")[0]} -{" "}
               {role.positions[0].period.split(" - ")[1]}
             </span>
 
             <div>
-              <h2 className="flex flex-wrap items-baseline gap-x-2.5 text-[1.15rem]">
+              <h2 className="flex flex-wrap items-baseline gap-x-2.5 text-[1.3rem]">
                 {role.url ? (
                   <a
                     href={role.url}
@@ -28,14 +28,14 @@ export function ExperienceList() {
                 ) : (
                   role.org
                 )}
-                {role.orgNote && <span className="label !text-[0.6rem]">{role.orgNote}</span>}
+                {role.orgNote && <span className="label !text-[0.7rem]">{role.orgNote}</span>}
               </h2>
 
               <ul className="mt-2 space-y-1">
                 {role.positions.map((position) => (
                   <li
                     key={position.title}
-                    className="flex flex-wrap items-baseline gap-x-2.5 text-[0.9rem]"
+                    className="flex flex-wrap items-baseline gap-x-2.5 text-[1rem]"
                   >
                     {position.current && (
                       <span
@@ -44,17 +44,17 @@ export function ExperienceList() {
                       />
                     )}
                     <span className="text-ink">{position.title}</span>
-                    <span className="font-mono text-[0.68rem] text-muted">{position.period}</span>
+                    <span className="font-mono text-[0.75rem] text-muted">{position.period}</span>
                   </li>
                 ))}
               </ul>
 
               {role.description.length === 1 ? (
-                <p className="mt-3 text-[0.925rem] leading-relaxed text-ink-2 pretty">
+                <p className="mt-3 text-[1rem] leading-relaxed text-ink-2 pretty">
                   {role.description[0]}
                 </p>
               ) : (
-                <ul className="mt-3 list-disc space-y-1.5 pl-4 text-[0.925rem] leading-relaxed text-ink-2 marker:text-muted">
+                <ul className="mt-3 list-disc space-y-1.5 pl-4 text-[1rem] leading-relaxed text-ink-2 marker:text-muted">
                   {role.description.map((point) => (
                     <li key={point} className="pretty">
                       {point}

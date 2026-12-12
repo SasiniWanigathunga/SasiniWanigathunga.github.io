@@ -193,7 +193,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                     setCursor(0);
                   }}
                   placeholder="Search pages, projects, links…"
-                  className="w-full bg-transparent py-3.5 text-[0.95rem] text-ink outline-none placeholder:text-muted"
+                  className="w-full bg-transparent py-3.5 text-[1.05rem] text-ink outline-none placeholder:text-muted"
                   aria-label="Search"
                 />
                 <button
@@ -228,9 +228,9 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                             active ? "bg-accent-soft text-ink" : "text-ink-2",
                           )}
                         >
-                          <span className="truncate text-[0.925rem]">{command.label}</span>
+                          <span className="truncate text-[1rem]">{command.label}</span>
                           {command.hint && (
-                            <span className="ml-auto hidden truncate font-mono text-[0.7rem] text-muted sm:block">
+                            <span className="ml-auto hidden truncate font-mono text-[0.78rem] text-muted sm:block">
                               {command.hint}
                             </span>
                           )}
@@ -244,11 +244,11 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
 
               <div className="flex items-center gap-4 border-t border-hairline px-4 py-2.5">
                 <Key>↑↓</Key>
-                <span className="text-[0.7rem] text-muted">navigate</span>
+                <span className="text-[0.78rem] text-muted">navigate</span>
                 <Key>↵</Key>
-                <span className="text-[0.7rem] text-muted">open</span>
+                <span className="text-[0.78rem] text-muted">open</span>
                 <Key>esc</Key>
-                <span className="text-[0.7rem] text-muted">close</span>
+                <span className="text-[0.78rem] text-muted">close</span>
               </div>
             </motion.div>
           </motion.div>
@@ -260,7 +260,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
 
 function Key({ children }: { children: ReactNode }) {
   return (
-    <kbd className="rounded border border-hairline bg-paper-2 px-1.5 py-0.5 font-mono text-[0.65rem] text-ink-2">
+    <kbd className="rounded border border-hairline bg-paper-2 px-1.5 py-0.5 font-mono text-[0.72rem] text-ink-2">
       {children}
     </kbd>
   );

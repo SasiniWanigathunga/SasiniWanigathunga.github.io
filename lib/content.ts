@@ -20,6 +20,7 @@ export const profile = {
   lastName: "Wanigathunga",
   /** Verbatim from the GitHub profile bio. */
   subtitle: "AI Research Engineer · ENTC Graduate, University of Moratuwa",
+  location: "Colombo, Sri Lanka",
   email: "wanigathungasasini@gmail.com",
   photo: "/profile.jpg",
   /** Research interests as listed on the Google Scholar profile. */
@@ -31,6 +32,8 @@ export const links = {
   linkedin: "https://www.linkedin.com/in/sasiniwanigathunga/",
   github: "https://github.com/SasiniWanigathunga",
   scholar: "https://scholar.google.com/citations?user=_GKqZqwAAAAJ&hl=en",
+  orcid: "https://orcid.org/0009-0001-3244-4146",
+  semanticScholar: "https://www.semanticscholar.org/author/Sasini-Wanigathunga/2339005844",
   arxiv: "https://arxiv.org/abs/2501.04696",
   /** Elsevier author share link for the Neural Networks article. */
   neuralNetworks: "https://authors.elsevier.com/c/1nvvg3BBjKzNSr",

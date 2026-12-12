@@ -11,7 +11,7 @@ export function PostList() {
           <Reveal as="li" key={post.href} delay={0.03 * i}>
             {/* Full width: the title leads, the date sits under it. */}
             <article className="entry !block">
-              <h2 className="text-[1.25rem] leading-snug">
+              <h2 className="text-[1.4rem] leading-snug">
                 <a
                   href={post.href}
                   target="_blank"
@@ -23,9 +23,9 @@ export function PostList() {
                 </a>
               </h2>
 
-              <p className="label mt-2 !text-[0.625rem]">{post.date}</p>
+              <p className="label mt-2 !text-[0.72rem]">{post.date}</p>
 
-              <p className="mt-3 text-[0.925rem] leading-relaxed text-ink-2 pretty">
+              <p className="mt-3 text-[1rem] leading-relaxed text-ink-2 pretty">
                 {post.summary}
               </p>
             </article>

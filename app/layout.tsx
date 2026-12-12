@@ -98,7 +98,7 @@ const personJsonLd = {
   url: siteUrl,
   email: profile.email,
   knowsAbout: [...profile.interests],
-  sameAs: [links.linkedin, links.github, links.scholar],
+  sameAs: [links.linkedin, links.github, links.scholar, links.orcid, links.semanticScholar],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -8,10 +8,10 @@ export function EducationList() {
       {education.map((entry, i) => (
         <Reveal as="li" key={entry.school} delay={0.04 * i}>
           <article className="entry">
-            <span className="label !text-[0.625rem] sm:pt-1.5">{entry.period}</span>
+            <span className="label !text-[0.72rem] sm:pt-1.5">{entry.period}</span>
 
             <div>
-              <h2 className="flex flex-wrap items-baseline gap-x-2.5 text-[1.15rem]">
+              <h2 className="flex flex-wrap items-baseline gap-x-2.5 text-[1.3rem]">
                 {"url" in entry && entry.url ? (
                   <a
                     href={entry.url}
@@ -25,16 +25,16 @@ export function EducationList() {
                 ) : (
                   entry.school
                 )}
-                <span className="label !text-[0.6rem]">{entry.place}</span>
+                <span className="label !text-[0.7rem]">{entry.place}</span>
               </h2>
 
-              <p className="mt-2 text-[0.925rem] leading-relaxed text-ink-2">{entry.degree}</p>
-              <p className="mt-2 font-mono text-[0.72rem] text-accent">{entry.result}</p>
+              <p className="mt-2 text-[1rem] leading-relaxed text-ink-2">{entry.degree}</p>
+              <p className="mt-2 font-mono text-[0.78rem] text-accent">{entry.result}</p>
 
               {entry.notes.length > 0 && (
                 <ul className="mt-2.5 space-y-1">
                   {entry.notes.map((note) => (
-                    <li key={note} className="flex items-baseline gap-2 text-[0.875rem] text-ink-2">
+                    <li key={note} className="flex items-baseline gap-2 text-[0.95rem] text-ink-2">
                       <span aria-hidden className="size-1 shrink-0 rounded-full bg-hairline-strong" />
                       {note}
                     </li>
@@ -44,12 +44,12 @@ export function EducationList() {
 
               {entry.coursework.length > 0 && (
                 <div className="mt-4">
-                  <p className="label !text-[0.6rem] mb-2.5">Selected coursework</p>
+                  <p className="label !text-[0.7rem] mb-2.5">Selected coursework</p>
                   <ul className="flex flex-wrap gap-1.5">
                     {entry.coursework.map((course) => (
                       <li
                         key={course}
-                        className="rounded border border-hairline bg-paper-2 px-2 py-1 font-mono text-[0.65rem] text-ink-2"
+                        className="rounded border border-hairline bg-paper-2 px-2 py-1 font-mono text-[0.72rem] text-ink-2"
                       >
                         {course}
                       </li>

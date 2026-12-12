@@ -37,7 +37,7 @@ export function Nav() {
         <div className="flex h-[4.5rem] items-center gap-5 px-5 sm:px-8">
           <Link href="/" aria-label={`${profile.name} — Home`} className="group flex shrink-0 items-center gap-3">
             <span className="grid size-8 place-items-center rounded border border-hairline-strong font-mono text-xs tracking-[-0.1em] text-accent group-hover:border-accent">sw.</span>
-            <span className="font-mono text-[0.7rem] tracking-tight text-ink-2">sasini<span className="hidden text-muted sm:inline"> / portfolio</span></span>
+            <span className="font-mono text-[0.78rem] tracking-tight text-ink-2">sasini<span className="hidden text-muted sm:inline"> / portfolio</span></span>
           </Link>
           <nav className="ml-auto hidden h-full items-center xl:flex" aria-label="Pages">
             {navItems.map((topic) => <Link key={topic.href} href={topic.href} aria-current={samePath(pathname, topic.href) ? "page" : undefined} className="nav-link">{topic.label}</Link>)}
@@ -52,7 +52,7 @@ export function Nav() {
       <dialog ref={dialog} id="mobile-menu" aria-label="Navigation" onClose={() => setMenuOpen(false)} className="no-print fixed inset-0 m-0 h-dvh max-h-none w-full max-w-none overflow-y-auto border-0 bg-paper p-0 text-ink backdrop:bg-paper">
         <div className="flex h-[4.5rem] items-center justify-between border-b border-hairline px-6"><span className="label">Navigation</span><button type="button" onClick={() => dialog.current?.close()} aria-label="Close menu" className="icon-button"><Close className="size-4" /></button></div>
         <nav className="mx-auto max-w-2xl px-6 py-6" aria-label="Mobile pages">
-          {navItems.map((topic, i) => <Link key={topic.href} href={topic.href} onClick={() => dialog.current?.close()} aria-current={samePath(pathname, topic.href) ? "page" : undefined} className={cx("flex items-center gap-5 border-b border-hairline py-4 text-xl tracking-tight", samePath(pathname, topic.href) && "text-accent")}><span className="font-mono text-[0.65rem] text-muted">{String(i).padStart(2, "0")}</span>{topic.label}<ArrowUpRight className="ml-auto size-4 text-muted" /></Link>)}
+          {navItems.map((topic, i) => <Link key={topic.href} href={topic.href} onClick={() => dialog.current?.close()} aria-current={samePath(pathname, topic.href) ? "page" : undefined} className={cx("flex items-center gap-5 border-b border-hairline py-4 text-xl tracking-tight", samePath(pathname, topic.href) && "text-accent")}><span className="font-mono text-[0.72rem] text-muted">{String(i).padStart(2, "0")}</span>{topic.label}<ArrowUpRight className="ml-auto size-4 text-muted" /></Link>)}
         </nav>
       </dialog>
     </>

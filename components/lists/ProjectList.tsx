@@ -10,10 +10,10 @@ export function ProjectList() {
         {projects.map((project, i) => (
           <Reveal as="li" key={project.title} delay={0.03 * i}>
             <article className="project-card entry">
-              <span className="label !text-[0.625rem] sm:pt-1.5">{project.period}</span>
+              <span className="label !text-[0.72rem] sm:pt-1.5">{project.period}</span>
 
               <div>
-                <h2 className="flex flex-wrap items-baseline gap-x-2.5 text-[1.15rem] leading-snug">
+                <h2 className="flex flex-wrap items-baseline gap-x-2.5 text-[1.3rem] leading-snug">
                   {project.href ? (
                     <a
                       href={project.href}
@@ -28,13 +28,13 @@ export function ProjectList() {
                     project.title
                   )}
                   {project.note && (
-                    <span className="font-mono text-[0.6rem] uppercase tracking-wider text-accent">
+                    <span className="font-mono text-[0.7rem] uppercase tracking-wider text-accent">
                       {project.note}
                     </span>
                   )}
                 </h2>
 
-                <p className="mt-2 text-[0.925rem] leading-relaxed text-ink-2 pretty">
+                <p className="mt-2 text-[1rem] leading-relaxed text-ink-2 pretty">
                   {project.description}
                 </p>
 
@@ -59,7 +59,7 @@ export function ProjectList() {
                   {project.stack.map((tech) => (
                     <li
                       key={tech}
-                      className="rounded border border-hairline bg-paper-2 px-2 py-1 font-mono text-[0.65rem] text-ink-2"
+                      className="rounded border border-hairline bg-paper-2 px-2 py-1 font-mono text-[0.72rem] text-ink-2"
                     >
                       {tech}
                     </li>

@@ -34,7 +34,7 @@ export function About() {
           as="h1"
           title="About"
           index="01"
-          aside={<span className="label !text-[0.6rem]">Researcher / Engineer</span>}
+          aside={<span className="label !text-[0.7rem]">Researcher / Engineer</span>}
         />
         <div className="about-copy space-y-5">
           {about.map((paragraph, i) => (
@@ -42,7 +42,7 @@ export function About() {
               as="p"
               key={i}
               delay={0.04 * i}
-              className="pretty text-[1rem] leading-[1.85] text-ink-2"
+              className="pretty text-[1.0625rem] leading-[1.85] text-ink-2"
             >
               <AboutContent content={paragraph.content} />
             </Reveal>

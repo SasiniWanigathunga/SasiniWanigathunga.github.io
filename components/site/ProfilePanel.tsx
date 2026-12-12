@@ -1,13 +1,15 @@
 import Link from "next/link";
 import { links, profile } from "@/lib/content";
 import { asset } from "@/lib/utils";
-import { ArrowUpRight, Download, Github, Linkedin, Mail, Scholar } from "@/components/ui/icons";
+import { ArrowUpRight, Download, Github, Linkedin, Mail, MapPin, Orcid, Scholar } from "@/components/ui/icons";
 
 const externalLinks = [
   { label: "Email", href: links.email, Icon: Mail, color: "text-[#d44638] dark:text-[#f28b82]" },
   { label: "LinkedIn", href: links.linkedin, Icon: Linkedin, color: "text-[#0a66c2] dark:text-[#70b5f9]" },
   { label: "GitHub", href: links.github, Icon: Github, color: "text-[#6e40c9] dark:text-[#b794f6]" },
   { label: "Google Scholar", href: links.scholar, Icon: Scholar, color: "text-[#4285f4] dark:text-[#8ab4f8]" },
+  { label: "ORCID", href: links.orcid, Icon: Orcid, color: "text-[#a6ce39]" },
+  { label: "Semantic Scholar", href: links.semanticScholar, Icon: Scholar, color: "text-[#1857b6] dark:text-[#78a9ff]" },
 ];
 
 export function ProfilePanelRail() {
@@ -30,7 +32,11 @@ function PanelBody() {
       </Link>
       <div className="profile-identity mt-7">
         <Link href="/" className="profile-name block font-serif text-[1.9rem] font-medium leading-[1.12] tracking-[-0.035em] transition-colors hover:text-accent">{profile.firstName}<br className="hidden lg:block" /><span className="lg:hidden"> </span>{profile.lastName}</Link>
-        <p className="profile-subtitle mt-3 text-[0.8rem] leading-[1.8] text-ink-2">{profile.subtitle}</p>
+        <p className="profile-subtitle mt-3 text-[0.9rem] leading-[1.75] text-ink-2">{profile.subtitle}</p>
+        <p className="profile-location mt-3 flex items-center gap-2 text-[0.85rem] text-muted">
+          <MapPin className="size-4 shrink-0 text-accent" />
+          {profile.location}
+        </p>
       </div>
       <ul className="profile-links mt-6 border-t border-hairline pt-3">
         {externalLinks.map(({ label, href, Icon, color }) => (
@@ -42,7 +48,7 @@ function PanelBody() {
           </li>
         ))}
       </ul>
-      <a href={asset(links.cv)} target="_blank" rel="noopener noreferrer" className="profile-cv button-secondary mt-5 w-full"><Download className="size-3.5 text-accent" />Curriculum vitae<span className="ml-auto font-mono text-[0.6rem] text-muted">PDF</span></a>
+      <a href={asset(links.cv)} target="_blank" rel="noopener noreferrer" className="profile-cv button-secondary mt-5 w-full"><Download className="size-3.5 text-accent" />Curriculum vitae<span className="ml-auto font-mono text-[0.7rem] text-muted">PDF</span></a>
     </div>
   );
 }
